@@ -36,7 +36,7 @@ Para ejecutar el proyecto se necesita:
 1. Clonar el repositorio:
 
    ```bash
-   git clone URL_DEL_REPOSITORIO
+   git clone https://github.com/ivanfc7/webgarden-backend.git
    ```
 
 2. Acceder al directorio del proyecto:
