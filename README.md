@@ -82,6 +82,24 @@ La base de datos almacena información relacionada con:
 - Aprendizajes desbloqueados.
 - Aportes ambientales.
 
+### Configuración de variables de entorno
+Creación del archivo .env
+
+1. Ubicarse en el directorio principal del backend, donde se encuentra el archivo manage.py.
+2. Crear un archivo denominado .env
+3. Abrir el archivo y agregar las variables de entorno requeridas por el proyecto.
+
+Ejemplo de configuración
+
+El contenido del archivo .env tendrá una estructura similar a la siguiente:
+
+```txt
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+BREVO_SENDER_NAME=Mi Jardin
+TURSO_URL_DATABASE=
+TURSO_API_KEY=
+```
 ## Migraciones
 
 Aplicar las migraciones para preparar la estructura de la base de datos:
